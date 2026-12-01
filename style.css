@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --orange:#FB5014;
+    --lightblue:#11cbff;
+}
+
+@font-face {
+    font-family: Poppins;
+    src: url("Poppins-Regular.ttf");
+}
+
+button{
+    cursor: pointer;
+}
+
+nav{
+    display: flex;
+}
+
+.container{
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+/* ---------------------------- header ------------------------------ */
+
+header{
+    padding-top: 50px;
+    font-family: Poppins;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo{
+    display: flex;
+    font-size: 34px;
+}
+
+header .logo .h1{
+    color: var(--orange);
+}
+
+header .logo .h2{
+    color: var(--lightblue);
+}
+
+header nav{
+    gap: 40px;
+}
+
+header a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+
+header .input{
+    display: flex;
+    justify-content: space-around;
+    gap: 100px;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 30px;
+    background-color: white;
+    padding: 5px 20px;
+}
+
+header input{
+    border: none;
+}
+
+header .input img{
+    width: 30px;
+}
+
