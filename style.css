@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Poppins;
 }
 
 :root{
@@ -30,8 +31,7 @@ nav{
 /* ---------------------------- header ------------------------------ */
 
 header{
-    padding-top: 50px;
-    font-family: Poppins;
+    padding-top: 20px;
 }
 
 .container{
@@ -82,3 +82,71 @@ header .input img{
     width: 30px;
 }
 
+/* ---------------------------- main ------------------------------ */
+
+main .container{
+    padding-top: 20px;
+    display: flex;
+}
+
+main .div1{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+main .div1 .div12{
+    display: flex;
+    gap: 35px;
+    font-size: 70px;
+}
+
+main .div1 .div12 h1{
+    color: var(--lightblue);
+}
+
+main .div1 .div12 div{
+    display: flex;
+    flex-direction: column;
+}
+
+main .div1 .div12 div h1{
+    color: black;
+}
+
+button{
+    background-color: var(--orange);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 75px;
+    font-size: 22px;
+    align-self: self-start;
+}
+
+main .div2{
+    width: 50%;
+    display: flex;
+    gap: 20px;
+}
+
+main .div2 img{
+    width: 90%;
+}
+
+.list{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card{
+    border: 1px solid black;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.card>img{
+    width: 100%;
+}
